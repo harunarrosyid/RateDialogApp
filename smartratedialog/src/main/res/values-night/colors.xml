@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="srd_surface">#1E1F22</color>
+    <color name="srd_on_surface">#E6E1E5</color>
+    <color name="srd_on_surface_variant">#CAC4D0</color>
+    <color name="srd_primary">#8AB4F8</color>
+    <color name="srd_on_primary">#062E6F</color>
+    <color name="srd_secondary_container">#303134</color>
+    <color name="srd_on_secondary_container">#E3E3E3</color>
+    <color name="srd_divider">#3C4043</color>
+    <color name="srd_drag_handle">#5F6368</color>
+    <color name="srd_promo_card_bg">#28292C</color>
+    <color name="srd_promo_icon_bg">#3C4043</color>
+</resources>

@@ -1,3 +1,38 @@
 <resources>
     <string name="app_name">RateDialogApp</string>
+    <string name="demo_heading">SmartRate Dialog 2.0 Demo</string>
+    <string name="demo_theme_system">System Theme</string>
+    <string name="demo_theme_light">Light Mode</string>
+    <string name="demo_theme_dark">Dark Mode</string>
+    <string name="demo_show_adaptive">Show Adaptive Dialog (In-App Review)</string>
+    <string name="demo_show_gold">Show Custom Gold Theme + Promo (Direct Store)</string>
+    <string name="demo_show_feedback_form">Open Feedback Form (Kritik / Saran / Ulasan / Bug)</string>
+    <string name="demo_increment_action">Increment Action (+1)</string>
+    <string name="demo_show_if_eligible">Trigger showIfEligible()</string>
+    <string name="demo_reset_tracker">Reset Tracker</string>
+
+    <string name="rate_title">Enjoying %1$s?</string>
+    <string name="rate_message">If %1$s has been helpful, please consider leaving a rating on Google Play or sending us feedback directly.</string>
+    <string name="rate_now">Rate on Play Store</string>
+    <string name="rate_later">Later</string>
+    <string name="rate_feedback">Send Feedback</string>
+    <string name="rate_promo_header">More helpful apps</string>
+    <string name="rate_promo_get">Open</string>
+    <string name="rate_email_subject">Feedback for %1$s</string>
+    <string name="rate_email_copied">No email app found. Support email copied: %1$s</string>
+
+    <string name="feedback_form_title">Kirim Masukan</string>
+    <string name="feedback_form_subtitle">Pilih kategori, tulis detailnya, lalu lampirkan file atau screenshot bila perlu.</string>
+    <string name="feedback_category_label">Kategori</string>
+    <string name="feedback_cat_criticism">Kritik</string>
+    <string name="feedback_cat_suggestion">Saran</string>
+    <string name="feedback_cat_review">Ulasan</string>
+    <string name="feedback_cat_bug">Bug</string>
+    <string name="feedback_message_label">Pesan</string>
+    <string name="feedback_message_hint">Tulis kritik, saran, ulasan, atau detail bug di sini...</string>
+    <string name="feedback_message_required">Mohon isi pesan terlebih dahulu sebelum mengirim.</string>
+    <string name="feedback_attachment_label">Lampiran (opsional)</string>
+    <string name="feedback_add_attachment">Lampirkan file / gambar</string>
+    <string name="feedback_include_device_info">Sertakan info aplikasi &amp; perangkat</string>
+    <string name="feedback_send_button">Kirim via Gmail / Email</string>
 </resources>
