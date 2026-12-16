@@ -1,5 +1,7 @@
 # Smart Rate Dialog
 
+[![JitPack](https://jitpack.io/v/harunarrosyid/RateDialogApp.svg)](https://jitpack.io/#harunarrosyid/RateDialogApp)
+
 `smartratedialog` is a lightweight, production-ready Android Bottom Sheet rating and support prompt library compatible with **Android Gradle Plugin 9.x (R8 Full Mode)**, **API 24–37 (Android 17)**, **Material Light/Dark Mode**, **multi-language & RTL layouts**, and **Google Play Ratings & Reviews policies**.
 
 ## Features
@@ -33,7 +35,7 @@ Step 2: Add the dependency in your module's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("com.github.harunarrosyid:smartratedialog:2.0.0")
+    implementation("com.github.harunarrosyid:RateDialogApp:2.0.0")
 }
 ```
 
